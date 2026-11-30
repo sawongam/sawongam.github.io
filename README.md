@@ -1,99 +1,136 @@
+<div align="center">
+
+<a href="https://sawongam.github.io"><img src="assets/favicon.svg" width="72" height="72" alt="SA monogram" /></a>
+
 # sawongam.github.io
 
-The developer hub of [Sangam Adhikari](https://sangamadhikari.com) (sawongam): open-source
-Flutter packages, shipped apps and developer tools, presented as a small code editor in the
-browser. Open files from the explorer, search the workspace, press <kbd>Ctrl</kbd>/<kbd>⌘</kbd>+<kbd>K</kbd>
-for the command palette, or type `help` in the terminal.
+**The developer hub of [Sangam Adhikari](https://sangamadhikari.com), built as a code editor in the browser.**
 
-**Live:** <https://sawongam.github.io> · **Portfolio:** <https://sangamadhikari.com>
+Open-source Flutter packages, shipped apps and developer tools, in one tab.
 
-## How it works
+[**Open the site →**](https://sawongam.github.io)
+&nbsp;·&nbsp; [Portfolio](https://sangamadhikari.com)
+&nbsp;·&nbsp; [pub.dev](https://pub.dev/publishers/sangamadhikari.com/packages)
+&nbsp;·&nbsp; [Blog](https://sawongam.com)
 
-Plain HTML, CSS and native ES modules. There is no framework, no dependencies and no build
-step: GitHub Pages serves the repository as it is.
+![No build step](https://img.shields.io/badge/build_step-none-61afef?style=flat-square)
+![Dependencies](https://img.shields.io/badge/dependencies-0-98c379?style=flat-square)
+![Vanilla JS](https://img.shields.io/badge/JavaScript-ES_modules-e5c07b?style=flat-square)
+![GitHub Pages](https://img.shields.io/badge/hosted_on-GitHub_Pages-c678dd?style=flat-square)
+
+<br />
+
+<a href="https://sawongam.github.io"><img src="docs/screenshot.png" alt="The site: an editor with an explorer, packages.dart open, and a terminal running whoami and install snoop" /></a>
+
+</div>
+
+## Things to try
+
+| | |
+| --- | --- |
+| **Explorer** | Open `packages.dart`, `apps.json`, `experience.yaml` and the rest. Each one is real content, written as code. |
+| **<kbd>Ctrl</kbd> / <kbd>⌘</kbd> + <kbd>K</kbd>** | Command palette: jump to any file or link, or copy an install command. |
+| **Terminal** | Type `help`. Try `whoami`, `packages`, `install snoop`, `neofetch`. <kbd>Tab</kbd> completes, <kbd>↑</kbd> recalls. |
+| **Search** | Searches every file and jumps to the matching line. |
+| **Source control** | This repo's real commit history, fetched live from GitHub. |
+
+## Under the hood
+
+- **No framework, no build, no dependencies.** HTML, CSS and native ES modules. GitHub Pages
+  serves the repo exactly as it is.
+- **One source of content.** Every fact lives in [`js/content.js`](js/content.js).
+  The editor's "files" aren't stored anywhere: [`files.js`](js/workspace/files.js) writes
+  each one from that data, and a [small regex highlighter](js/lib/highlight.js) colours it.
+- **Works without JavaScript.** With JS off you get a plain, readable page with the same
+  content, which is also what search engines and screen readers read.
+- **SEO.** Structured data (Person, ProfilePage, and every package and tool as
+  SoftwareSourceCode), a
+  social share card, a sitemap and [`llms.txt`](llms.txt).
+- **One Dark everywhere.** Every colour is a token in [`css/base.css`](css/base.css).
+  Swap that block to re-theme the whole site.
+
+## Project structure
 
 ```
-index.html               page shell, plain-HTML copy of the content, JSON-LD
-404.html                 not-found page
-css/
-  base.css               design tokens, reset
-  shell.css              title bar, activity rail, sidebar, status bar
-  editor.css             tabs, buffers, syntax colours
-  terminal.css           terminal panel
-  palette.css            command palette
-  page.css               the plain page shown without JavaScript
-js/
-  main.js                entry point
-  content.js             every fact on the site: profile, packages, apps, experience
-  palette.js             Ctrl/⌘K command palette
-  lib/
-    dom.js               small DOM helpers
-    highlight.js         tiny regex syntax highlighter (Markdown, Dart, JSON, YAML, shell)
-  workspace/
-    files.js             renders content.js as README.md, packages.dart, apps.json, …
-    editor.js            explorer, tabs, buffers, status bar
-    sidebar.js           search and source-control panels
-    icons.js             file-type icons
-  terminal/
-    terminal.js          input, history, Tab completion
-    commands.js          the command registry
-assets/
-  favicon.svg            the icon; every other icon size is rendered from it
-  og.svg                 source of og.png, the social share card
-site.webmanifest         name, colours and icons for "Add to home screen"
-llms.txt                 plain-text summary for AI search tools
-robots.txt, sitemap.xml  crawler instructions
+├── index.html              page shell, no-JS content, SEO meta and JSON-LD
+├── 404.html
+├── css/
+│   ├── base.css            theme tokens and reset
+│   ├── shell.css           title bar, activity rail, sidebar, status bar
+│   ├── editor.css          tabs, buffers, syntax colours
+│   ├── terminal.css
+│   ├── palette.css
+│   └── page.css            the no-JS page
+├── js/
+│   ├── main.js             entry point
+│   ├── content.js          ← edit this to update the site
+│   ├── palette.js          command palette
+│   ├── lib/                DOM helpers, syntax highlighter
+│   ├── workspace/          explorer, tabs, buffers, search, git panel
+│   └── terminal/           terminal UI and command registry
+├── assets/                 favicon.svg (icon source), og.svg (share card source)
+├── scripts/icons.sh        renders every icon size from favicon.svg
+├── site.webmanifest  llms.txt  robots.txt  sitemap.xml
 ```
 
-The editor's files aren't stored anywhere as text. `workspace/files.js` writes each one from
-`content.js`, and `lib/highlight.js` colours it, so the facts live in one place.
+## Run it locally
 
-The source-control panel lists this repository's real recent commits from the public
-GitHub API.
-
-## Updating content
-
-1. Edit `js/content.js`.
-2. Make the same change in the static copies that search engines read:
-   - `index.html`: the `<main class="page">` copy (the whole site with JavaScript off) and
-     the JSON-LD in `<head>`
-   - `llms.txt`
-   - `assets/og.svg` if a number on the share card changed (then re-render it, below)
-3. Bump `<lastmod>` in `sitemap.xml` and `dateModified` in the JSON-LD.
-
-To add a terminal command, add an entry to `COMMANDS` in `js/terminal/commands.js`. `help`
-and Tab completion pick it up automatically.
-
-## Icons and share card
-
-Every icon comes from `assets/favicon.svg`. After changing it, regenerate the rest with
-[librsvg](https://wiki.gnome.org/Projects/LibRsvg) and [ImageMagick](https://imagemagick.org):
+ES modules need a web server, so opening `index.html` directly won't work:
 
 ```sh
-cd assets
-sed 's/ rx="14"//' favicon.svg > /tmp/square.svg   # iOS rounds the corners itself
-sed -e 's/ rx="14"//' -e 's|<g fill="none"|<g transform="translate(6.4 6.4) scale(0.8)" fill="none"|' \
-  favicon.svg > /tmp/maskable.svg                    # Android crops to a circle; keep a safe zone
-for s in 16 32 48; do rsvg-convert -w $s -h $s favicon.svg -o /tmp/ico$s.png; done
-magick /tmp/ico16.png /tmp/ico32.png /tmp/ico48.png ../favicon.ico
-rsvg-convert -w 180 -h 180 /tmp/square.svg  -o apple-touch-icon.png
-rsvg-convert -w 192 -h 192 favicon.svg      -o icon-192.png
-rsvg-convert -w 512 -h 512 favicon.svg      -o icon-512.png
-rsvg-convert -w 512 -h 512 /tmp/maskable.svg -o icon-maskable-512.png
-```
-
-`og.png` uses web fonts, so render it in a browser instead: open `assets/og.svg` in Chrome
-with the window at 1200×630 and take a screenshot (DevTools → Run command →
-"Capture full size screenshot"), or use any headless-browser screenshot tool.
-
-## Running locally
-
-ES modules need a web server (opening the file directly won't work):
-
-```sh
-python3 -m http.server 8000
-# or
-npx serve .
+git clone https://github.com/sawongam/sawongam.github.io
+cd sawongam.github.io
+python3 -m http.server 8000     # or: npx serve .
 ```
 
 Then open <http://localhost:8000>.
+
+## Updating
+
+<details>
+<summary><b>Content</b></summary>
+
+1. Edit [`js/content.js`](js/content.js). The editor, terminal and palette update from it.
+2. Copy the change to the static versions that crawlers read:
+   - `index.html`: the `<main class="page">` section and the JSON-LD in `<head>`
+   - `llms.txt`
+   - `assets/og.svg`, if a number on the share card changed
+3. Bump `<lastmod>` in `sitemap.xml` and `dateModified` in the JSON-LD.
+
+</details>
+
+<details>
+<summary><b>Terminal commands</b></summary>
+
+Add an entry to `COMMANDS` in [`js/terminal/commands.js`](js/terminal/commands.js).
+`help` and <kbd>Tab</kbd> completion pick it up automatically.
+
+```js
+{
+  name: "hello",
+  desc: "say hi",
+  run: (args, io) => io.print("hi there", "ok"),
+},
+```
+
+</details>
+
+<details>
+<summary><b>Icons and share card</b></summary>
+
+Every icon is rendered from `assets/favicon.svg`. After editing it, run:
+
+```sh
+./scripts/icons.sh   # needs librsvg and ImageMagick
+```
+
+`assets/og.png` uses web fonts, so render `assets/og.svg` in a browser at 1200×630 and save a
+screenshot over it (Chrome DevTools → Run command → "Capture full size screenshot").
+
+</details>
+
+---
+
+<div align="center">
+<sub>Built by <a href="https://sangamadhikari.com">Sangam Adhikari</a> in Nepal 🇳🇵</sub>
+</div>
