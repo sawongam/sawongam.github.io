@@ -1,0 +1,367 @@
+/* The IDE frame: title bar, activity rail, sidebar and status bar. */
+
+.ide {
+  display: grid;
+  grid-template-rows: var(--title-h) minmax(0, 1fr) var(--status-h);
+  height: 100vh;
+  height: 100dvh;
+}
+
+/* Without JavaScript the workspace has nothing to show, so the plain page takes over (page.css). */
+html:not(.js) .ide {
+  display: none;
+}
+
+html.js body {
+  overflow: hidden;
+}
+
+/* ---------- Title bar ---------- */
+
+.titlebar {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0 0.85rem;
+  border-bottom: 1px solid var(--line);
+  background: var(--bg-2);
+}
+
+.titlebar__dots {
+  display: flex;
+  gap: 6px;
+}
+
+.titlebar__dots span {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--red);
+}
+
+.titlebar__dots span:nth-child(2) {
+  background: var(--orange);
+}
+
+.titlebar__dots span:nth-child(3) {
+  background: var(--signal);
+}
+
+.titlebar__sig {
+  display: inline-flex;
+  height: 1.7rem;
+  flex-shrink: 0;
+  opacity: 0.9;
+  transition: opacity 0.2s, filter 0.2s;
+}
+
+.titlebar__sig img {
+  height: 100%;
+  width: auto;
+}
+
+.titlebar__sig:hover {
+  opacity: 1;
+  filter: brightness(1.15);
+}
+
+.titlebar__path {
+  flex: 1;
+  margin: 0;
+  color: var(--mute);
+  font-size: 12px;
+  text-align: center;
+}
+
+.titlebar__cmd {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.25rem 0.6rem;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: var(--bg-3);
+  color: var(--mute);
+  white-space: nowrap;
+}
+
+.titlebar__cmd kbd {
+  color: var(--signal);
+  font-size: 11px;
+}
+
+.titlebar__cmd:hover {
+  border-color: var(--signal-dim);
+  color: var(--fg);
+}
+
+/* ---------- Body grid ---------- */
+
+.ide__body {
+  display: grid;
+  grid-template-columns: var(--activity-w) var(--sidebar-w) minmax(0, 1fr);
+  min-height: 0;
+}
+
+/* ---------- Activity rail ---------- */
+
+.activity {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.5rem 0;
+  border-right: 1px solid var(--line);
+}
+
+.activity__btn {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border: 0;
+  border-left: 2px solid transparent;
+  background: none;
+  color: var(--mute);
+}
+
+.activity__btn:hover,
+.activity__btn.is-active {
+  color: var(--fg);
+}
+
+.activity__btn.is-active {
+  border-left-color: var(--signal);
+}
+
+/* ---------- Sidebar ---------- */
+
+.sidebar {
+  min-width: 0;
+  overflow: auto;
+  border-right: 1px solid var(--line);
+  background: var(--panel);
+}
+
+.sidebar__panel {
+  padding: 0.65rem 0.4rem 1rem;
+}
+
+.sidebar__label {
+  margin: 0 0.5rem 0.75rem;
+  color: var(--mute);
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.tree summary {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.35rem 0.5rem;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  list-style: none;
+  cursor: pointer;
+}
+
+.tree summary::-webkit-details-marker {
+  display: none;
+}
+
+.tree summary::before {
+  content: "▾";
+  width: 0.7rem;
+  color: var(--mute);
+  font-size: 10px;
+}
+
+.tree:not([open]) summary::before {
+  content: "▸";
+}
+
+.tree__file {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  width: 100%;
+  padding: 0.3rem 0.5rem 0.3rem 1.1rem;
+  border: 0;
+  border-radius: 3px;
+  background: none;
+  color: var(--mute);
+  text-align: left;
+}
+
+.tree__file:hover {
+  background: rgb(168 255 62 / 0.06);
+  color: var(--fg);
+}
+
+.tree__file.is-active {
+  background: rgb(168 255 62 / 0.12);
+  color: var(--signal);
+}
+
+/* File-type icon colours */
+.ico {
+  flex: none;
+}
+.ico--folder { color: var(--yellow); }
+.ico--md     { color: var(--blue); }
+.ico--dart   { color: #40c4ff; }
+.ico--json   { color: var(--orange); }
+.ico--yaml   { color: var(--pink); }
+.ico--link   { color: var(--cyan); }
+.ico--sh     { color: var(--signal); }
+
+/* Search and git lists */
+.sidebar__input {
+  width: calc(100% - 1rem);
+  margin: 0 0.5rem 0.75rem;
+  padding: 0.45rem 0.55rem;
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  background: var(--bg);
+  outline: none;
+}
+
+.sidebar__input:focus {
+  border-color: var(--signal-dim);
+}
+
+.sidebar__list {
+  display: grid;
+  gap: 2px;
+  margin: 0;
+  padding: 0 0.35rem;
+  list-style: none;
+}
+
+.sidebar__list button,
+.sidebar__list a {
+  display: grid;
+  gap: 2px;
+  width: 100%;
+  padding: 0.4rem 0.5rem;
+  border: 0;
+  border-radius: 3px;
+  background: none;
+  color: var(--fg);
+  text-align: left;
+  text-decoration: none;
+}
+
+.sidebar__list button:hover,
+.sidebar__list a:hover {
+  background: var(--signal-wash);
+}
+
+.sidebar__empty {
+  padding: 0.4rem 0.5rem;
+  color: var(--mute);
+  font-size: 12px;
+}
+
+.hit__file {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: var(--mute);
+  font-size: 11px;
+}
+
+.hit__ln {
+  margin-left: -0.4rem;
+  color: var(--faint);
+}
+
+.hit__text,
+.commit__msg {
+  overflow: hidden;
+  font-size: 12px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.hit__text mark {
+  border-radius: 2px;
+  background: rgb(168 255 62 / 0.25);
+  color: var(--signal);
+}
+
+.commit__meta {
+  color: var(--mute);
+  font-size: 11px;
+}
+
+/* ---------- Status bar ---------- */
+
+.statusbar {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0 0.75rem;
+  overflow: hidden;
+  background: #143528;
+  color: #b7d0bc;
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+.statusbar__right {
+  margin-left: auto;
+}
+
+/* ---------- Narrow screens: stack everything ---------- */
+
+@media (max-width: 860px) {
+  html.js body {
+    overflow: auto;
+  }
+
+  .ide {
+    height: auto;
+    min-height: 100dvh;
+  }
+
+  .ide__body {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .activity {
+    flex-direction: row;
+    justify-content: center;
+    padding: 0.25rem;
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .activity__btn {
+    border-left: 0;
+    border-bottom: 2px solid transparent;
+  }
+
+  .activity__btn.is-active {
+    border-bottom-color: var(--signal);
+  }
+
+  .sidebar {
+    max-height: 200px;
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .titlebar__path,
+  .titlebar__cmd span,
+  .statusbar__link {
+    display: none;
+  }
+
+  .titlebar__cmd {
+    margin-left: auto;
+  }
+}

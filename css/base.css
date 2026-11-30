@@ -1,0 +1,104 @@
+/* Design tokens, reset and shared primitives. */
+
+:root {
+  /* Surfaces */
+  --bg: #0a1210;
+  --bg-2: #0e1a16;
+  --bg-3: #13231d;
+  --panel: #0c1713;
+  --term-bg: #070e0b;
+  --line: #1e332a;
+
+  /* Text */
+  --fg: #d7e4d8;
+  --mute: #6f8576;
+  --faint: #3d5246;
+
+  /* Accents */
+  --signal: #a8ff3e;
+  --signal-dim: #6fad28;
+  --signal-wash: rgb(168 255 62 / 0.1);
+  --cyan: #5eead4;
+  --orange: #ffb45a;
+  --pink: #ff7eb6;
+  --blue: #7db7ff;
+  --red: #ff6b5a;
+  --yellow: #e8d35a;
+
+  /* Type */
+  --font: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+  --display: "Syne", system-ui, sans-serif;
+  --code-size: 13px;
+  --code-lh: 22px;
+
+  /* Layout */
+  --title-h: 40px;
+  --status-h: 26px;
+  --activity-w: 48px;
+  --sidebar-w: 248px;
+  --tabs-h: 36px;
+  --term-h: 220px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  height: 100%;
+}
+
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font);
+  font-size: 13px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: var(--signal);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+button,
+input {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+kbd {
+  font: inherit;
+}
+
+:focus-visible {
+  outline: 1px solid var(--signal);
+  outline-offset: -1px;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    animation: none !important;
+    scroll-behavior: auto !important;
+  }
+}

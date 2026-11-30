@@ -1,0 +1,78 @@
+/* Command palette (Ctrl/⌘K). */
+
+.pal {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: grid;
+  place-items: start center;
+  padding: 12vh 1rem 0;
+}
+
+.pal__scrim {
+  position: absolute;
+  inset: 0;
+  background: rgb(0 0 0 / 0.55);
+}
+
+.pal__box {
+  position: relative;
+  width: min(560px, 100%);
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--bg-3);
+  box-shadow: 0 24px 80px rgb(0 0 0 / 0.55);
+}
+
+.pal__input {
+  width: 100%;
+  padding: 0.95rem 1rem;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  background: none;
+  outline: none;
+  font-size: 14px;
+  caret-color: var(--signal);
+}
+
+.pal__list {
+  max-height: 320px;
+  margin: 0;
+  padding: 0.35rem;
+  overflow: auto;
+  list-style: none;
+}
+
+.pal__list li {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.5rem 0.65rem;
+  border-radius: 4px;
+  color: var(--mute);
+  cursor: pointer;
+}
+
+.pal__list li[aria-selected="true"],
+.pal__list li:hover {
+  background: rgb(168 255 62 / 0.12);
+  color: var(--fg);
+}
+
+.pal__list .pal__empty {
+  cursor: default;
+}
+
+.pal__kind {
+  color: var(--faint);
+  font-size: 11px;
+}
+
+.pal__hint {
+  margin: 0;
+  padding: 0.45rem 0.85rem 0.65rem;
+  border-top: 1px solid var(--line);
+  color: var(--mute);
+  font-size: 11px;
+}

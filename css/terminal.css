@@ -1,0 +1,80 @@
+/* The terminal panel under the editor. */
+
+.term {
+  display: grid;
+  grid-template-rows: 28px minmax(0, 1fr);
+  min-height: 0;
+  border-top: 1px solid var(--line);
+  background: var(--term-bg);
+}
+
+.term:focus-within {
+  box-shadow: inset 0 1px 0 rgb(168 255 62 / 0.25);
+}
+
+.term__bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 0.75rem;
+  border-bottom: 1px solid var(--line);
+  color: var(--mute);
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  user-select: none;
+}
+
+.term__cwd {
+  color: var(--signal-dim);
+  letter-spacing: 0;
+}
+
+.term__body {
+  min-height: 0;
+  padding: 0.55rem 0.75rem 0.75rem;
+  overflow: auto;
+  font-size: 12px;
+  cursor: text;
+}
+
+.term__out {
+  display: grid;
+  gap: 0.1rem;
+}
+
+/* `pre-wrap` keeps the column padding in help/packages output. */
+.term__out > div {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.term__out .dim { color: var(--mute); }
+.term__out .ok  { color: var(--signal); }
+.term__out .err { color: var(--red); }
+.term__out .cmd { color: var(--cyan); }
+
+.term__in {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin: 0.15rem 0 0;
+}
+
+.term__prompt {
+  flex: none;
+  white-space: nowrap;
+  user-select: none;
+}
+
+.term__prompt span:first-child { color: var(--signal); }
+.term__prompt span:last-child  { color: var(--blue); }
+
+.term__in input {
+  flex: 1;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  outline: none;
+  caret-color: var(--signal);
+}

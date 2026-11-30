@@ -1,58 +1,57 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sawongam — Flutter Developer in Nepal | Sangam Adhikari</title>
-  <meta name="description" content="Developer hub for Sangam Adhikari, a Flutter Full-Stack Developer in Nepal. Open-source packages on pub.dev, production apps for 25,000+ users, and links to sangamadhikari.com." />
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sawongam · Flutter Developer Hub of Sangam Adhikari</title>
+  <meta name="description" content="Developer hub of Sangam Adhikari (sawongam), Flutter full-stack developer in Nepal: 16 open-source Dart and Flutter packages, shipped apps and developer tools." />
   <meta name="author" content="Sangam Adhikari" />
-  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
-  <meta name="googlebot" content="index, follow" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
   <meta name="theme-color" content="#0a1210" />
   <meta name="color-scheme" content="dark" />
   <link rel="canonical" href="https://sawongam.github.io/" />
 
-  <!-- Identity / entity linking -->
+  <!-- Identity: ties this site to the same person as the main domain -->
   <link rel="me" href="https://sangamadhikari.com" />
   <link rel="me" href="https://github.com/sawongam" />
   <link rel="me" href="https://www.linkedin.com/in/sawongam" />
-  <link rel="me" href="https://pub.dev/publishers/sangamadhikari.com" />
   <link rel="author" href="https://sangamadhikari.com" />
 
+  <!-- Social cards -->
   <meta property="og:type" content="profile" />
   <meta property="og:locale" content="en_US" />
-  <meta property="og:url" content="https://sawongam.github.io/" />
-  <meta property="og:title" content="Sawongam — Flutter Developer in Nepal | Sangam Adhikari" />
-  <meta property="og:description" content="Flutter packages, production apps, and open-source work by Sangam Adhikari — Flutter Full-Stack Developer in Nepal." />
   <meta property="og:site_name" content="Sawongam" />
+  <meta property="og:url" content="https://sawongam.github.io/" />
+  <meta property="og:title" content="Sawongam · Flutter Developer Hub of Sangam Adhikari" />
+  <meta property="og:description" content="Open-source Flutter packages, shipped apps and developer tools by Sangam Adhikari, Flutter full-stack developer in Nepal." />
   <meta property="og:image" content="https://sawongam.github.io/assets/og.png" />
-  <meta property="og:image:type" content="image/png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="Sawongam developer hub — Sangam Adhikari" />
+  <meta property="og:image:alt" content="Sawongam developer hub, Sangam Adhikari" />
   <meta property="profile:first_name" content="Sangam" />
   <meta property="profile:last_name" content="Adhikari" />
   <meta property="profile:username" content="sawongam" />
-
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Sawongam — Flutter Developer in Nepal" />
-  <meta name="twitter:description" content="Flutter packages, demos, and production apps by Sangam Adhikari, a Flutter developer in Nepal." />
-  <meta name="twitter:image" content="https://sawongam.github.io/assets/og.png" />
-  <meta name="twitter:image:alt" content="Sawongam developer hub — Sangam Adhikari" />
 
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-  <link rel="icon" href="assets/favicon-48.png" type="image/png" sizes="48x48" />
+  <!-- Icons -->
   <link rel="icon" href="/favicon.ico" sizes="any" />
-  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" sizes="192x192" />
-  <link rel="sitemap" type="application/xml" href="https://sawongam.github.io/sitemap.xml" />
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
 
-  <link rel="dns-prefetch" href="https://sangamadhikari.com" />
-  <link rel="dns-prefetch" href="https://github.com" />
-  <link rel="dns-prefetch" href="https://pub.dev" />
+  <!-- Styles -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Syne:wght@700;800&display=swap" />
+  <link rel="stylesheet" href="/css/base.css" />
+  <link rel="stylesheet" href="/css/shell.css" />
+  <link rel="stylesheet" href="/css/editor.css" />
+  <link rel="stylesheet" href="/css/terminal.css" />
+  <link rel="stylesheet" href="/css/palette.css" />
+  <link rel="stylesheet" href="/css/page.css" />
+
+  <!-- Mark JS as available before first paint, so the static page never flashes -->
+  <script>document.documentElement.classList.add("js");</script>
+  <script type="module" src="/js/main.js"></script>
 
   <script type="application/ld+json">
   {
@@ -64,476 +63,231 @@
         "name": "Sangam Adhikari",
         "alternateName": ["sawongam", "Sawongam"],
         "url": "https://sangamadhikari.com",
-        "image": "https://sawongam.github.io/assets/og.png",
-        "email": "mailto:sangamadhikari.61@gmail.com",
+        "email": "mailto:info@sangamadhikari.com",
         "jobTitle": "Flutter Full-Stack Developer",
-        "description": "Flutter Full-Stack Developer in Nepal with 3+ years of experience building production applications used by 25,000+ users.",
-        "address": {
-          "@type": "PostalAddress",
-          "addressCountry": "NP"
-        },
+        "description": "Flutter Full-Stack Developer in Nepal with 3.5+ years of experience building production applications used by 25,000+ users.",
+        "address": { "@type": "PostalAddress", "addressCountry": "NP" },
+        "worksFor": { "@type": "Organization", "name": "Black Tech" },
+        "knowsAbout": ["Flutter", "Dart", "NestJS", "Next.js", "Bloc", "RAG", "WebSockets", "CI/CD", "Shorebird", "Offline-first mobile apps"],
         "sameAs": [
+          "https://sangamadhikari.com",
+          "https://sawongam.com",
+          "https://sawongam.github.io",
           "https://github.com/sawongam",
           "https://www.linkedin.com/in/sawongam",
-          "https://sangamadhikari.com",
-          "https://sawongam.github.io",
           "https://pub.dev/publishers/sangamadhikari.com"
-        ],
-        "knowsAbout": [
-          "Flutter", "Dart", "NestJS", "Next.js", "Bloc", "RAG", "CI/CD",
-          "Codemagic", "Shorebird", "WebSockets", "Offline-first mobile apps"
-        ],
-        "worksFor": {
-          "@type": "Organization",
-          "name": "Miocache Technology"
-        }
+        ]
       },
       {
         "@type": "WebSite",
         "@id": "https://sawongam.github.io/#website",
         "url": "https://sawongam.github.io/",
         "name": "Sawongam Developer Hub",
-        "alternateName": "sawongam.github.io",
-        "description": "Open-source Flutter packages, demos, and production work by Sangam Adhikari, a Flutter developer in Nepal.",
         "inLanguage": "en",
         "publisher": { "@id": "https://sangamadhikari.com/#person" },
-        "creator": { "@id": "https://sangamadhikari.com/#person" },
-        "isPartOf": {
-          "@type": "WebSite",
-          "@id": "https://sangamadhikari.com/#website",
-          "name": "Sangam Adhikari",
-          "url": "https://sangamadhikari.com"
-        },
         "about": { "@id": "https://sangamadhikari.com/#person" }
       },
       {
-        "@type": ["WebPage", "ProfilePage"],
+        "@type": "ProfilePage",
         "@id": "https://sawongam.github.io/#webpage",
         "url": "https://sawongam.github.io/",
-        "name": "Sawongam — Flutter Developer in Nepal | Sangam Adhikari",
-        "description": "Developer hub for Sangam Adhikari, a Flutter Full-Stack Developer in Nepal — packages, production apps, and links to sangamadhikari.com.",
+        "name": "Sawongam · Flutter Developer Hub of Sangam Adhikari",
+        "dateModified": "2026-11-30",
         "isPartOf": { "@id": "https://sawongam.github.io/#website" },
-        "about": { "@id": "https://sangamadhikari.com/#person" },
         "mainEntity": { "@id": "https://sangamadhikari.com/#person" },
-        "primaryImageOfPage": {
-          "@type": "ImageObject",
-          "url": "https://sawongam.github.io/assets/og.png",
-          "width": 1200,
-          "height": 630
-        },
-        "breadcrumb": {
-          "@type": "BreadcrumbList",
-          "itemListElement": [
-            {
-              "@type": "ListItem",
-              "position": 1,
-              "name": "Sangam Adhikari",
-              "item": "https://sangamadhikari.com"
-            },
-            {
-              "@type": "ListItem",
-              "position": 2,
-              "name": "Sawongam Developer Hub",
-              "item": "https://sawongam.github.io/"
-            }
-          ]
-        }
+        "primaryImageOfPage": { "@type": "ImageObject", "url": "https://sawongam.github.io/assets/og.png", "width": 1200, "height": 630 },
+        "hasPart": { "@id": "https://sawongam.github.io/#packages" }
       },
       {
         "@type": "ItemList",
         "@id": "https://sawongam.github.io/#packages",
-        "name": "Flutter packages by Sangam Adhikari",
-        "itemListOrder": "https://schema.org/ItemListOrderAscending",
-        "numberOfItems": 2,
+        "name": "Dart and Flutter packages by Sangam Adhikari",
+        "numberOfItems": 16,
         "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "item": { "@id": "https://sawongam.github.io/#package-multi_tap_action" }
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "item": { "@id": "https://sawongam.github.io/#package-tournament_bracket_kit" }
-          }
+          { "@type": "ListItem", "position": 1, "item": { "@type": "SoftwareSourceCode", "name": "snoop", "url": "https://pub.dev/packages/snoop", "codeRepository": "https://github.com/sawongam/snoop", "programmingLanguage": "Dart", "license": "https://opensource.org/licenses/MIT" } },
+          { "@type": "ListItem", "position": 2, "item": { "@type": "SoftwareSourceCode", "name": "snoop_dio", "url": "https://pub.dev/packages/snoop_dio", "codeRepository": "https://github.com/sawongam/snoop", "programmingLanguage": "Dart" } },
+          { "@type": "ListItem", "position": 3, "item": { "@type": "SoftwareSourceCode", "name": "snoop_http", "url": "https://pub.dev/packages/snoop_http", "codeRepository": "https://github.com/sawongam/snoop", "programmingLanguage": "Dart" } },
+          { "@type": "ListItem", "position": 4, "item": { "@type": "SoftwareSourceCode", "name": "snoop_chopper", "url": "https://pub.dev/packages/snoop_chopper", "codeRepository": "https://github.com/sawongam/snoop", "programmingLanguage": "Dart" } },
+          { "@type": "ListItem", "position": 5, "item": { "@type": "SoftwareSourceCode", "name": "snoop_bloc", "url": "https://pub.dev/packages/snoop_bloc", "codeRepository": "https://github.com/sawongam/snoop", "programmingLanguage": "Dart" } },
+          { "@type": "ListItem", "position": 6, "item": { "@type": "SoftwareSourceCode", "name": "snoop_riverpod", "url": "https://pub.dev/packages/snoop_riverpod", "codeRepository": "https://github.com/sawongam/snoop", "programmingLanguage": "Dart" } },
+          { "@type": "ListItem", "position": 7, "item": { "@type": "SoftwareSourceCode", "name": "snoop_provider", "url": "https://pub.dev/packages/snoop_provider", "codeRepository": "https://github.com/sawongam/snoop", "programmingLanguage": "Dart" } },
+          { "@type": "ListItem", "position": 8, "item": { "@type": "SoftwareSourceCode", "name": "snoop_getx", "url": "https://pub.dev/packages/snoop_getx", "codeRepository": "https://github.com/sawongam/snoop", "programmingLanguage": "Dart" } },
+          { "@type": "ListItem", "position": 9, "item": { "@type": "SoftwareSourceCode", "name": "snoop_mobx", "url": "https://pub.dev/packages/snoop_mobx", "codeRepository": "https://github.com/sawongam/snoop", "programmingLanguage": "Dart" } },
+          { "@type": "ListItem", "position": 10, "item": { "@type": "SoftwareSourceCode", "name": "snoop_signals", "url": "https://pub.dev/packages/snoop_signals", "codeRepository": "https://github.com/sawongam/snoop", "programmingLanguage": "Dart" } },
+          { "@type": "ListItem", "position": 11, "item": { "@type": "SoftwareSourceCode", "name": "droidkit", "url": "https://pub.dev/packages/droidkit", "codeRepository": "https://github.com/sawongam/droidkit", "programmingLanguage": "Dart" } },
+          { "@type": "ListItem", "position": 12, "item": { "@type": "SoftwareSourceCode", "name": "fts5_query", "url": "https://pub.dev/packages/fts5_query", "codeRepository": "https://github.com/sawongam/fts5-query", "programmingLanguage": "Dart" } },
+          { "@type": "ListItem", "position": 13, "item": { "@type": "SoftwareSourceCode", "name": "drift_fts5_query", "url": "https://pub.dev/packages/drift_fts5_query", "codeRepository": "https://github.com/sawongam/fts5-query", "programmingLanguage": "Dart" } },
+          { "@type": "ListItem", "position": 14, "item": { "@type": "SoftwareSourceCode", "name": "country_phone_kit", "url": "https://pub.dev/packages/country_phone_kit", "codeRepository": "https://github.com/sawongam/country-phone-kit", "programmingLanguage": "Dart" } },
+          { "@type": "ListItem", "position": 15, "item": { "@type": "SoftwareSourceCode", "name": "tournament_bracket_kit", "url": "https://pub.dev/packages/tournament_bracket_kit", "codeRepository": "https://github.com/sawongam/tournament-bracket-kit", "programmingLanguage": "Dart" } },
+          { "@type": "ListItem", "position": 16, "item": { "@type": "SoftwareSourceCode", "name": "multi_tap_action", "url": "https://pub.dev/packages/multi_tap_action", "codeRepository": "https://github.com/sawongam/multi-tap-action", "programmingLanguage": "Dart" } }
         ]
-      },
-      {
-        "@type": ["SoftwareApplication", "SoftwareSourceCode"],
-        "@id": "https://sawongam.github.io/#package-multi_tap_action",
-        "name": "multi_tap_action",
-        "applicationCategory": "DeveloperApplication",
-        "operatingSystem": "Flutter",
-        "programmingLanguage": "Dart",
-        "codeRepository": "https://github.com/sawongam/multi_tap_action",
-        "url": "https://pub.dev/packages/multi_tap_action",
-        "downloadUrl": "https://pub.dev/packages/multi_tap_action",
-        "license": "https://opensource.org/licenses/MIT",
-        "description": "Flutter package to detect a specific number of taps on a widget and trigger custom actions.",
-        "author": { "@id": "https://sangamadhikari.com/#person" },
-        "offers": {
-          "@type": "Offer",
-          "price": "0",
-          "priceCurrency": "USD"
-        }
-      },
-      {
-        "@type": ["SoftwareApplication", "SoftwareSourceCode"],
-        "@id": "https://sawongam.github.io/#package-tournament_bracket_kit",
-        "name": "tournament_bracket_kit",
-        "applicationCategory": "DeveloperApplication",
-        "operatingSystem": "Flutter",
-        "programmingLanguage": "Dart",
-        "codeRepository": "https://github.com/sawongam/tournament_bracket_kit",
-        "url": "https://pub.dev/packages/tournament_bracket_kit",
-        "downloadUrl": "https://pub.dev/packages/tournament_bracket_kit",
-        "license": "https://opensource.org/licenses/MIT",
-        "description": "Customizable Flutter widget for single-elimination tournament brackets with pan/zoom and round tabs.",
-        "author": { "@id": "https://sangamadhikari.com/#person" },
-        "offers": {
-          "@type": "Offer",
-          "price": "0",
-          "priceCurrency": "USD"
-        }
       }
     ]
   }
   </script>
 </head>
 <body>
-  <div class="ide" id="ide">
-    <!-- Title bar -->
+  <!--
+    Interactive workspace. Its explorer, buffers, tabs and terminal output are
+    rendered by js/ from js/content.js; this markup is only the frame.
+  -->
+  <div class="ide" aria-label="Interactive workspace">
     <header class="titlebar">
       <div class="titlebar__dots" aria-hidden="true"><span></span><span></span><span></span></div>
-      <a class="titlebar__sig" href="https://sangamadhikari.com" rel="noopener noreferrer" title="Sangam Adhikari" aria-label="Sangam Adhikari signature">
-        <img src="assets/signature.svg" width="120" height="57" alt="SA signature" />
+      <a class="titlebar__sig" href="https://sangamadhikari.com" rel="noopener noreferrer" title="sangamadhikari.com">
+        <img src="/assets/signature.svg" width="120" height="57" alt="Sangam Adhikari" />
       </a>
-      <p class="titlebar__path">sawongam — workspace</p>
-      <button type="button" class="titlebar__cmd" id="cmd-open" title="Command palette (Ctrl+K)">
-        <span>⌘K</span> Command palette
+      <p class="titlebar__path">sawongam · workspace</p>
+      <button type="button" class="titlebar__cmd" id="cmd-open">
+        <kbd id="cmd-key">Ctrl K</kbd><span>Command palette</span>
       </button>
     </header>
 
     <div class="ide__body">
-      <!-- Activity rail -->
-      <aside class="activity" aria-label="Activity">
-        <button type="button" class="activity__btn is-active" data-panel="explorer" title="Explorer" aria-label="Explorer">
+      <nav class="activity" aria-label="Views">
+        <button type="button" class="activity__btn is-active" data-panel="explorer" aria-pressed="true" title="Explorer" aria-label="Explorer">
           <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M4 4h7l2 2h7v14H4V4zm2 4v10h12V8H6zm2 2h8v2H8v-2zm0 4h5v2H8v-2z"/></svg>
         </button>
-        <button type="button" class="activity__btn" data-panel="search" title="Search" aria-label="Search">
+        <button type="button" class="activity__btn" data-panel="search" aria-pressed="false" title="Search" aria-label="Search">
           <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M10.5 3a7.5 7.5 0 015.95 12.1l3.72 3.73-1.41 1.41-3.73-3.72A7.5 7.5 0 1110.5 3zm0 2a5.5 5.5 0 100 11 5.5 5.5 0 000-11z"/></svg>
         </button>
-        <button type="button" class="activity__btn" data-panel="git" title="Source control" aria-label="Source control">
+        <button type="button" class="activity__btn" data-panel="git" aria-pressed="false" title="Source control" aria-label="Source control">
           <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 2a2.5 2.5 0 00-.9 4.83v3.34L7.7 13.57A2.5 2.5 0 107.7 15.7l3.4-3.4v3.87A2.5 2.5 0 1014.5 15V9.17A2.5 2.5 0 0012 2z"/></svg>
         </button>
-        <a class="activity__btn activity__btn--link" href="https://github.com/sawongam" rel="noopener noreferrer" title="GitHub" aria-label="GitHub">
+        <a class="activity__btn" href="https://github.com/sawongam" rel="noopener noreferrer" title="GitHub" aria-label="GitHub">
           <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 2C6.48 2 2 6.58 2 12.26c0 4.52 2.87 8.35 6.84 9.7.5.1.68-.22.68-.48v-1.7c-2.78.62-3.37-1.37-3.37-1.37-.46-1.2-1.12-1.52-1.12-1.52-.92-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.9 1.58 2.36 1.12 2.94.86.09-.67.35-1.12.63-1.38-2.22-.26-4.55-1.14-4.55-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.7 0 0 .84-.28 2.75 1.05A9.2 9.2 0 0112 6.8c.85 0 1.7.12 2.5.35 1.9-1.33 2.74-1.05 2.74-1.05.55 1.4.2 2.44.1 2.7.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.8-4.57 5.06.36.32.68.95.68 1.92v2.84c0 .27.18.59.69.49A10.27 10.27 0 0022 12.26C22 6.58 17.52 2 12 2z"/></svg>
         </a>
-      </aside>
+      </nav>
 
-      <!-- Sidebar -->
-      <aside class="sidebar" id="sidebar">
-        <div class="sidebar__panel is-active" data-panel-view="explorer">
-          <p class="sidebar__label">Explorer</p>
+      <aside class="sidebar">
+        <section class="sidebar__panel" data-panel-view="explorer" aria-label="Explorer">
+          <h2 class="sidebar__label">Explorer</h2>
           <details open class="tree">
             <summary>
               <svg class="ico ico--folder" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="currentColor" d="M1.5 2.5h5l1 1.5H14.5v9H1.5v-10.5z"/></svg>
               SAWONGAM
             </summary>
-            <button type="button" class="tree__file is-active" data-file="readme">
-              <svg class="ico ico--md" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="currentColor" d="M2 2h12v12H2V2zm2 2v8h1.5L7 9.5 8.5 12H10V4H8.5v5.2L7 6.7 5.5 9.2V4H4zm7 0v8h1.5V8.8L14 12h1.2l-1.7-3.4L15.5 4H14l-1.5 2.8V4H11z"/></svg>
-              README.md
-            </button>
-            <button type="button" class="tree__file" data-file="packages">
-              <svg class="ico ico--dart" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="currentColor" d="M2.5 8.5 8 2.5h4.5L14 4v4.5L8.5 14H4L2.5 12.5v-4z"/><path fill="#0a1210" d="M8 4.2 4.8 7.4v2.3L8 13l3.5-3.5V7.2L8 4.2z"/></svg>
-              packages.dart
-            </button>
-            <button type="button" class="tree__file" data-file="apps">
-              <svg class="ico ico--json" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="currentColor" d="M5 2c-1.5 0-2 1.2-2 2.5S2 7 2 8s1 2.5 1 3.5S3.5 14 5 14v-1.5c-.4 0-.5-.4-.5-1S5 10 5 9s-.5-2-.5-2.5.1-1 .5-1V2zm6 0v1.5c.4 0 .5.4.5 1S11 6 11 7s.5 2 .5 2.5-.1 1-.5 1V14c1.5 0 2-1.2 2-2.5S14 9 14 8s-1-2.5-1-3.5S12.5 2 11 2z"/></svg>
-              apps.json
-            </button>
-            <button type="button" class="tree__file" data-file="stack">
-              <svg class="ico ico--yaml" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="currentColor" d="M3 2h3l2 5 2-5h3l-3.5 8V14H6.5V10L3 2z"/></svg>
-              stack.yaml
-            </button>
-            <button type="button" class="tree__file" data-file="ecosystem">
-              <svg class="ico ico--link" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="currentColor" d="M6.3 9.7a3 3 0 010-4.2l2-2a3 3 0 014.2 4.2l-1 1-.9-.9 1-1a1.7 1.7 0 10-2.4-2.4l-2 2a1.7 1.7 0 002.4 2.4l.2-.2.9.9-.2.2a3 3 0 01-4.2 0zm3.4-3.4a3 3 0 010 4.2l-2 2a3 3 0 01-4.2-4.2l1-1 .9.9-1 1a1.7 1.7 0 102.4 2.4l2-2a1.7 1.7 0 00-2.4-2.4l-.2.2-.9-.9.2-.2a3 3 0 014.2 0z"/></svg>
-              ecosystem.links
-            </button>
-            <button type="button" class="tree__file" data-file="contact">
-              <svg class="ico ico--sh" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="currentColor" d="M2 3h12v10H2V3zm2 2v6h8V5H4zm1.2 1.2 2.3 1.8-2.3 1.8.7 1 3.3-2.6L5.9 5.2l-.7 1zm4.3 4.1H11v1.3H7.5v-1.3z"/></svg>
-              contact.sh
-            </button>
+            <div id="explorer-files"></div>
           </details>
-        </div>
-        <div class="sidebar__panel" data-panel-view="search">
-          <p class="sidebar__label">Search</p>
-          <input class="sidebar__input" id="sidebar-search" type="search" placeholder="Search workspace…" autocomplete="off" />
-          <ul class="sidebar__hits" id="search-hits"></ul>
-        </div>
-        <div class="sidebar__panel" data-panel-view="git">
-          <p class="sidebar__label">Source Control</p>
-          <pre class="gitlog" id="git-log"></pre>
-        </div>
+        </section>
+        <section class="sidebar__panel" data-panel-view="search" aria-label="Search" hidden>
+          <h2 class="sidebar__label">Search</h2>
+          <input class="sidebar__input" id="sidebar-search" type="search" placeholder="Search workspace" autocomplete="off" aria-label="Search workspace" />
+          <ul class="sidebar__list" id="search-hits"></ul>
+        </section>
+        <section class="sidebar__panel" data-panel-view="git" aria-label="Source control" hidden>
+          <h2 class="sidebar__label">Source control · master</h2>
+          <ul class="sidebar__list" id="git-log"></ul>
+        </section>
       </aside>
 
-      <!-- Editor column -->
-      <section class="workspace">
-        <div class="tabs" id="tabs" role="tablist" aria-label="Open editors"></div>
+      <section class="workspace" aria-label="Editor">
+        <div class="tabs" id="tabs" role="tablist" aria-label="Open files"></div>
+        <div class="editor" id="editor"></div>
 
-        <div class="editor" id="editor">
-          <!-- README -->
-          <article class="buf is-active" data-buf="readme" role="tabpanel">
-            <div class="buf__gutter" aria-hidden="true"></div>
-            <pre class="buf__code"><code><span class="tok-h1"># SAWONGAM</span>
-
-<span class="tok-cmt">/// Developer hub for Sangam Adhikari</span>
-<span class="tok-cmt">/// Primary site → https://sangamadhikari.com</span>
-
-<span class="tok-kw">class</span> <span class="tok-type">Sawongam</span> <span class="tok-p">{</span>
-  <span class="tok-kw">final</span> name = <span class="tok-str">"Sangam Adhikari"</span>;
-  <span class="tok-kw">final</span> handle = <span class="tok-str">"sawongam"</span>;
-  <span class="tok-kw">final</span> role = <span class="tok-str">"Flutter Full-Stack Developer"</span>;
-  <span class="tok-kw">final</span> usersShipped = <span class="tok-num">25000</span>;
-  <span class="tok-kw">final</span> years = <span class="tok-num">3</span>;
-  <span class="tok-kw">final</span> base = <span class="tok-str">"Nepal"</span>;
-
-  <span class="tok-type">Uri</span> get portfolio =&gt; <span class="tok-type">Uri</span>.parse(<span class="tok-str">"https://sangamadhikari.com"</span>);
-  <span class="tok-type">Uri</span> get github =&gt; <span class="tok-type">Uri</span>.parse(<span class="tok-str">"https://github.com/sawongam"</span>);
-  <span class="tok-type">Uri</span> get pub =&gt; <span class="tok-type">Uri</span>.parse(<span class="tok-str">"https://pub.dev/publishers/sangamadhikari.com"</span>);
-<span class="tok-p">}</span>
-
-<span class="tok-cmt">// Tip: open files from the explorer · press Ctrl/⌘K for commands</span>
-<span class="tok-cmt">// This page is the tools layer. Long-form content stays on the main domain.</span></code></pre>
-          </article>
-
-          <!-- packages -->
-          <article class="buf" data-buf="packages" role="tabpanel" hidden>
-            <div class="buf__gutter" aria-hidden="true"></div>
-            <pre class="buf__code"><code><span class="tok-kw">import</span> <span class="tok-str">'package:flutter/widgets.dart'</span>;
-
-<span class="tok-cmt">/// Publisher: sangamadhikari.com</span>
-<span class="tok-cmt">/// https://pub.dev/publishers/sangamadhikari.com/packages</span>
-
-<span class="tok-kw">final</span> packages = [
-  <span class="tok-type">PubPackage</span>(
-    name: <span class="tok-str">"multi_tap_action"</span>,
-    version: <span class="tok-str">"2.1.1"</span>,
-    license: <span class="tok-str">"MIT"</span>,
-    desc: <span class="tok-str">"Detect N taps on any widget — double, triple, custom."</span>,
-    install: <span class="tok-str">"flutter pub add multi_tap_action"</span>,
-    links: {
-      <span class="tok-str">"pub"</span>: <span class="tok-str">"https://pub.dev/packages/multi_tap_action"</span>,
-      <span class="tok-str">"src"</span>: <span class="tok-str">"https://github.com/sawongam/multi_tap_action"</span>,
-    },
-  ),
-  <span class="tok-type">PubPackage</span>(
-    name: <span class="tok-str">"tournament_bracket_kit"</span>,
-    version: <span class="tok-str">"0.1.0"</span>,
-    license: <span class="tok-str">"MIT"</span>,
-    desc: <span class="tok-str">"Single-elim brackets · pan/zoom · round tabs · custom cards."</span>,
-    install: <span class="tok-str">"flutter pub add tournament_bracket_kit"</span>,
-    links: {
-      <span class="tok-str">"pub"</span>: <span class="tok-str">"https://pub.dev/packages/tournament_bracket_kit"</span>,
-      <span class="tok-str">"src"</span>: <span class="tok-str">"https://github.com/sawongam/tournament_bracket_kit"</span>,
-    },
-  ),
-];
-
-<span class="tok-cmt">// Click an install line in the terminal below to copy it.</span></code></pre>
-          </article>
-
-          <!-- apps -->
-          <article class="buf" data-buf="apps" role="tabpanel" hidden>
-            <div class="buf__gutter" aria-hidden="true"></div>
-            <pre class="buf__code"><code><span class="tok-p">{</span>
-  <span class="tok-str">"$schema"</span>: <span class="tok-str">"sawongam/production-apps"</span>,
-  <span class="tok-str">"caseStudies"</span>: <span class="tok-str">"https://sangamadhikari.com/portfolio"</span>,
-  <span class="tok-str">"apps"</span>: [
-    {
-      <span class="tok-str">"name"</span>: <span class="tok-str">"Simple Patro"</span>,
-      <span class="tok-str">"users"</span>: <span class="tok-num">25000</span>,
-      <span class="tok-str">"stack"</span>: [<span class="tok-str">"Flutter"</span>, <span class="tok-str">"Hive"</span>, <span class="tok-str">"Workmanager"</span>, <span class="tok-str">"Widgets"</span>],
-      <span class="tok-str">"note"</span>: <span class="tok-str">"Offline-first Nepali calendar"</span>
-    },
-    {
-      <span class="tok-str">"name"</span>: <span class="tok-str">"RestroX"</span>,
-      <span class="tok-str">"dau"</span>: <span class="tok-num">5000</span>,
-      <span class="tok-str">"stack"</span>: [<span class="tok-str">"Flutter"</span>, <span class="tok-str">"Bloc"</span>, <span class="tok-str">"WebSocket"</span>, <span class="tok-str">"Payments"</span>],
-      <span class="tok-str">"note"</span>: <span class="tok-str">"Restaurant OS · GetX→Bloc migration"</span>
-    },
-    {
-      <span class="tok-str">"name"</span>: <span class="tok-str">"Chablyy"</span>,
-      <span class="tok-str">"stack"</span>: [<span class="tok-str">"Flutter"</span>, <span class="tok-str">"NestJS"</span>, <span class="tok-str">"Next.js"</span>, <span class="tok-str">"RAG"</span>, <span class="tok-str">"SIP"</span>],
-      <span class="tok-str">"note"</span>: <span class="tok-str">"AI social automation + voice"</span>
-    },
-    {
-      <span class="tok-str">"name"</span>: <span class="tok-str">"Futsal Planner Hub"</span>,
-      <span class="tok-str">"stack"</span>: [<span class="tok-str">"Flutter"</span>, <span class="tok-str">"Brackets"</span>, <span class="tok-str">"Scheduling"</span>],
-      <span class="tok-str">"note"</span>: <span class="tok-str">"Tournament management · Play Store"</span>
-    }
-  ]
-<span class="tok-p">}</span></code></pre>
-          </article>
-
-          <!-- stack -->
-          <article class="buf" data-buf="stack" role="tabpanel" hidden>
-            <div class="buf__gutter" aria-hidden="true"></div>
-            <pre class="buf__code"><code><span class="tok-key">languages</span>:
-  - <span class="tok-str">Dart</span>
-  - <span class="tok-str">JavaScript</span>
-
-<span class="tok-key">clients</span>:
-  - <span class="tok-str">Flutter</span>
-  - <span class="tok-str">Bloc / Cubit</span>
-  - <span class="tok-str">Provider</span>
-
-<span class="tok-key">servers</span>:
-  - <span class="tok-str">NestJS</span>
-  - <span class="tok-str">Next.js</span>
-  - <span class="tok-str">Zustand</span>
-
-<span class="tok-key">ops</span>:
-  - <span class="tok-str">Docker</span>
-  - <span class="tok-str">GitHub Actions</span>
-  - <span class="tok-str">Codemagic</span>
-  - <span class="tok-str">Shorebird</span>
-  - <span class="tok-str">Vercel</span>
-
-<span class="tok-key">ai</span>:
-  - <span class="tok-str">LLM APIs</span>
-  - <span class="tok-str">RAG</span>
-  - <span class="tok-str">Vector search</span>
-  - <span class="tok-str">Prompt chaining</span>
-
-<span class="tok-cmt"># Owned end-to-end: architecture → ship → maintain</span></code></pre>
-          </article>
-
-          <!-- ecosystem -->
-          <article class="buf" data-buf="ecosystem" role="tabpanel" hidden>
-            <div class="buf__gutter" aria-hidden="true"></div>
-            <pre class="buf__code"><code><span class="tok-cmt"># One brand · two surfaces</span>
-<span class="tok-cmt"># Long-form + portfolio on primary domain</span>
-<span class="tok-cmt"># Packages + demos on this GitHub Pages hub</span>
-
-<span class="tok-key">PRIMARY</span>   <span class="tok-str">https://sangamadhikari.com</span>                 <span class="tok-cmt"># blog · resume · contact</span>
-<span class="tok-key">WORK</span>      <span class="tok-str">https://sangamadhikari.com/portfolio</span>       <span class="tok-cmt"># case studies</span>
-<span class="tok-key">CODE</span>      <span class="tok-str">https://github.com/sawongam</span>               <span class="tok-cmt"># repos</span>
-<span class="tok-key">PACKAGES</span>  <span class="tok-str">https://pub.dev/publishers/sangamadhikari.com/packages</span>
-<span class="tok-key">NETWORK</span>   <span class="tok-str">https://www.linkedin.com/in/sawongam</span>
-<span class="tok-key">HUB</span>       <span class="tok-str">https://sawongam.github.io</span>               <span class="tok-cmt"># you are here</span></code></pre>
-          </article>
-
-          <!-- contact -->
-          <article class="buf" data-buf="contact" role="tabpanel" hidden>
-            <div class="buf__gutter" aria-hidden="true"></div>
-            <pre class="buf__code"><code><span class="tok-cmt">#!/usr/bin/env bash</span>
-<span class="tok-cmt"># contact.sh — reach Sangam Adhikari</span>
-
-<span class="tok-kw">export</span> NAME=<span class="tok-str">"Sangam Adhikari"</span>
-<span class="tok-kw">export</span> ROLE=<span class="tok-str">"Flutter Full-Stack Developer"</span>
-<span class="tok-kw">export</span> LOC=<span class="tok-str">"Nepal"</span>
-
-<span class="tok-fn">open</span> <span class="tok-str">"mailto:sangamadhikari.61@gmail.com"</span>
-<span class="tok-fn">open</span> <span class="tok-str">"https://sangamadhikari.com/#contact"</span>
-<span class="tok-fn">open</span> <span class="tok-str">"https://github.com/sawongam"</span>
-<span class="tok-fn">open</span> <span class="tok-str">"tel:+9779819102869"</span>
-
-<span class="tok-fn">echo</span> <span class="tok-str">"Build something that ships."</span></code></pre>
-          </article>
-        </div>
-
-        <!-- Terminal -->
-        <div class="term" id="term" tabindex="0" aria-label="Terminal">
+        <div class="term" id="term">
           <div class="term__bar">
             <span>TERMINAL</span>
             <span class="term__cwd">~/sawongam</span>
           </div>
           <div class="term__body" id="term-body">
-            <div class="term__out" id="term-out" aria-live="polite"></div>
+            <div class="term__out" id="term-out" role="log" aria-live="polite"></div>
             <form class="term__in" id="term-form" autocomplete="off">
               <label class="term__prompt" for="term-input"><span>sawongam</span>:<span>~</span>$</label>
-              <input id="term-input" name="cmd" spellcheck="false" aria-label="Terminal input" />
+              <input id="term-input" name="cmd" spellcheck="false" autocapitalize="off" enterkeyhint="send" />
             </form>
           </div>
         </div>
       </section>
     </div>
 
-    <!-- Status bar -->
     <footer class="statusbar">
-      <span id="status-branch">main*</span>
-      <span id="status-file">README.md</span>
-      <span>UTF-8</span>
-      <span>Dart · SEO wired → <a href="https://sangamadhikari.com" rel="noopener noreferrer">sangamadhikari.com</a></span>
-      <span class="statusbar__right">Ln <span id="status-ln">1</span> · Col 1</span>
+      <span>⎇ master</span>
+      <span id="status-file"></span>
+      <span id="status-lang"></span>
+      <span class="statusbar__link"><a href="https://sangamadhikari.com" rel="noopener noreferrer">sangamadhikari.com</a></span>
+      <span class="statusbar__right">Ln <span id="status-ln">1</span>, Col 1</span>
     </footer>
   </div>
 
-  <!-- Command palette -->
   <div class="pal" id="pal" hidden>
     <div class="pal__scrim" data-close-pal></div>
     <div class="pal__box" role="dialog" aria-modal="true" aria-label="Command palette">
-      <input id="pal-input" class="pal__input" type="text" placeholder="Type a command…" autocomplete="off" />
-      <ul class="pal__list" id="pal-list"></ul>
-      <p class="pal__hint">↑↓ navigate · Enter run · Esc close</p>
+      <input id="pal-input" class="pal__input" type="text" placeholder="Type a command or file name" autocomplete="off"
+             role="combobox" aria-expanded="true" aria-controls="pal-list" aria-autocomplete="list" />
+      <ul class="pal__list" id="pal-list" role="listbox" aria-label="Commands"></ul>
+      <p class="pal__hint">↑↓ to move · Enter to run · Esc to close</p>
     </div>
   </div>
 
-  <!-- Crawlable content for search engines (same facts as the IDE UI) -->
-  <main class="seo" id="content">
-    <h1>Sawongam — Flutter Developer Hub for Sangam Adhikari</h1>
+  <!--
+    The same facts as a plain page. Search engines and screen readers read it,
+    and it is what you see with JavaScript turned off.
+  -->
+  <main class="page" id="content">
+    <h1>Sawongam: the developer hub of Sangam Adhikari</h1>
     <p>
-      Sawongam is the open-source and tools layer for
-      <a href="https://sangamadhikari.com">Sangam Adhikari</a>, a Flutter Full-Stack Developer
-      in Nepal. Long-form articles and portfolio case studies live on
-      <a href="https://sangamadhikari.com">sangamadhikari.com</a>; this GitHub Pages site
-      highlights Flutter packages, production apps, and developer links from Nepal.
+      <a href="https://sangamadhikari.com">Sangam Adhikari</a> (sawongam) is a Flutter Full-Stack
+      Developer in Nepal with 3.5+ years of production apps, used by 25,000+ people. This GitHub
+      Pages site collects his open-source packages, apps and developer tools. Case studies, the CV
+      and contact details live on <a href="https://sangamadhikari.com">sangamadhikari.com</a>.
     </p>
+    <p>Right now: leading mobile development of Sizzbe at Black Tech.</p>
 
-    <h2>Flutter packages</h2>
+    <h2>Open-source Dart and Flutter packages</h2>
     <ul>
       <li>
-        <a href="https://pub.dev/packages/multi_tap_action">multi_tap_action</a>
-        — detect N taps on any widget.
-        <a href="https://github.com/sawongam/multi_tap_action">Source</a>
+        <a href="https://pub.dev/packages/snoop">snoop</a>: in-app debug inspector for Flutter (network, live state, logs and routes), with adapters for
+        <a href="https://pub.dev/packages/snoop_dio">Dio</a>, <a href="https://pub.dev/packages/snoop_http">http</a>,
+        <a href="https://pub.dev/packages/snoop_chopper">Chopper</a>, <a href="https://pub.dev/packages/snoop_bloc">Bloc</a>,
+        <a href="https://pub.dev/packages/snoop_riverpod">Riverpod</a>, <a href="https://pub.dev/packages/snoop_provider">Provider</a>,
+        <a href="https://pub.dev/packages/snoop_getx">GetX</a>, <a href="https://pub.dev/packages/snoop_mobx">MobX</a> and
+        <a href="https://pub.dev/packages/snoop_signals">Signals</a>.
+        <a href="https://github.com/sawongam/snoop">Source</a>
       </li>
-      <li>
-        <a href="https://pub.dev/packages/tournament_bracket_kit">tournament_bracket_kit</a>
-        — single-elimination brackets with pan/zoom.
-        <a href="https://github.com/sawongam/tournament_bracket_kit">Source</a>
-      </li>
+      <li><a href="https://pub.dev/packages/droidkit">droidkit</a>: the Android toolchain for Flutter without Android Studio. <a href="https://github.com/sawongam/droidkit">Source</a></li>
+      <li><a href="https://pub.dev/packages/fts5_query">fts5_query</a> and <a href="https://pub.dev/packages/drift_fts5_query">drift_fts5_query</a>: safe SQLite FTS5 search filters, with Drift integration. <a href="https://github.com/sawongam/fts5-query">Source</a></li>
+      <li><a href="https://pub.dev/packages/country_phone_kit">country_phone_kit</a>: countries, flags, dial codes and phone validation. <a href="https://github.com/sawongam/country-phone-kit">Source</a></li>
+      <li><a href="https://pub.dev/packages/tournament_bracket_kit">tournament_bracket_kit</a>: single-elimination brackets with pan and zoom. <a href="https://github.com/sawongam/tournament-bracket-kit">Source</a></li>
+      <li><a href="https://pub.dev/packages/multi_tap_action">multi_tap_action</a>: detect any number of taps on a widget. <a href="https://github.com/sawongam/multi-tap-action">Source</a></li>
     </ul>
-    <p>
-      Publisher:
-      <a href="https://pub.dev/publishers/sangamadhikari.com/packages">sangamadhikari.com on pub.dev</a>
-    </p>
+    <p>All packages: <a href="https://pub.dev/publishers/sangamadhikari.com/packages">sangamadhikari.com on pub.dev</a></p>
 
-    <h2>Production apps</h2>
+    <h2>Apps</h2>
     <ul>
-      <li>Simple Patro — offline-first Nepali calendar (25,000+ users)</li>
-      <li>RestroX — restaurant platform (5,000+ daily active users)</li>
-      <li>Chablyy — AI social automation (Flutter, NestJS, Next.js, RAG, SIP)</li>
-      <li>Futsal Planner Hub — tournament management</li>
+      <li><a href="https://sizzbe.com">Sizzbe</a>: food delivery and dining for Nepal</li>
+      <li><a href="https://restrox.co">RestroX</a>: restaurant management, 5,000+ daily active users</li>
+      <li><a href="https://chablyy.com">Chablyy</a>: AI social automation and voice (Flutter, NestJS, Next.js, RAG, SIP)</li>
+      <li><a href="https://play.google.com/store/apps/details?id=com.simplepatro.app">Simple Patro</a>: offline-first Nepali calendar, 15,000+ users</li>
+      <li><a href="https://khulladigitallibrary.com">Khulla Digital Library</a>: open-source, local-first library management</li>
+      <li><a href="https://play.google.com/store/apps/details?id=com.nepalfutsalhub.futsalplannerhub">Futsal Planner Hub</a>: tournament management</li>
+      <li><a href="https://ukhantukka.com">Ukhan Tukka</a>: 884 Nepali proverbs with English meanings</li>
     </ul>
-    <p>
-      Case studies:
-      <a href="https://sangamadhikari.com/portfolio">sangamadhikari.com/portfolio</a>
-    </p>
+    <p>Case studies: <a href="https://sangamadhikari.com/projects">sangamadhikari.com/projects</a></p>
+
+    <h2>Developer tools</h2>
+    <ul>
+      <li><a href="https://github.com/sawongam/zed-flutter-run">Flutter Run for Zed</a>: run and debug Flutter in Zed, with hot reload on save</li>
+      <li><a href="https://github.com/sawongam/gnirehtet-gui">Gnirehtet GUI</a>: share a computer's internet with an Android phone over USB</li>
+      <li><a href="https://github.com/sawongam/clevo-control-center-linux">Clevo Control Center for Linux</a>: fan, power and keyboard control for Clevo laptops</li>
+    </ul>
+
+    <h2>Experience</h2>
+    <ul>
+      <li>Black Tech, Flutter Developer (2026 to now): Sizzbe</li>
+      <li>Miocache Technology, Flutter Full-Stack Developer (2025 to 2026): Chablyy</li>
+      <li>Black Tech, Flutter Developer (2024 to 2025): RestroX, Simple Patro</li>
+      <li>Pine Softwares, Flutter Developer (2023 to 2024)</li>
+    </ul>
 
     <h2>Elsewhere</h2>
     <ul>
-      <li><a href="https://github.com/sawongam">GitHub — sawongam</a></li>
-      <li><a href="https://www.linkedin.com/in/sawongam">LinkedIn — sawongam</a></li>
-      <li><a href="https://sangamadhikari.com/#contact">Contact on sangamadhikari.com</a></li>
-      <li><a href="mailto:sangamadhikari.61@gmail.com">sangamadhikari.61@gmail.com</a></li>
+      <li><a href="https://sangamadhikari.com">Portfolio: sangamadhikari.com</a></li>
+      <li><a href="https://sawongam.com">Blog: sawongam.com</a></li>
+      <li><a href="https://github.com/sawongam">GitHub: sawongam</a></li>
+      <li><a href="https://www.linkedin.com/in/sawongam">LinkedIn: sawongam</a></li>
+      <li><a href="https://sangamadhikari.com/contact">Contact</a> or <a href="mailto:info@sangamadhikari.com">info@sangamadhikari.com</a></li>
     </ul>
   </main>
-
-  <noscript>
-    <p>Enable JavaScript for the interactive IDE workspace, or use the links above.</p>
-  </noscript>
-
-  <script src="js/main.js" defer></script>
 </body>
 </html>
