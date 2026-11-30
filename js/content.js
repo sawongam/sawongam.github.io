@@ -42,15 +42,23 @@ export const packages = [
     desc: "In-app debug inspector: network, live state, logs and routes in a floating overlay.",
     repo: "https://github.com/sawongam/snoop",
   },
-  ...["dio", "http", "chopper", "bloc", "riverpod", "provider", "getx", "mobx", "signals"].map(
-    (adapter) => ({
-      name: `snoop_${adapter}`,
-      version: "1.0.0",
-      family: "snoop",
-      desc: `${adapter} adapter for snoop.`,
-      repo: "https://github.com/sawongam/snoop",
-    }),
-  ),
+  ...Object.entries({
+    dio: "Dio",
+    http: "package:http",
+    chopper: "Chopper",
+    bloc: "Bloc",
+    riverpod: "Riverpod",
+    provider: "Provider",
+    getx: "GetX",
+    mobx: "MobX",
+    signals: "Signals",
+  }).map(([id, label]) => ({
+    name: `snoop_${id}`,
+    version: "1.0.0",
+    family: "snoop",
+    desc: `${label} adapter for snoop, the in-app Flutter debug inspector.`,
+    repo: "https://github.com/sawongam/snoop",
+  })),
   {
     name: "droidkit",
     version: "1.0.1",

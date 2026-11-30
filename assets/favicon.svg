@@ -1,16 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="SA">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Sawongam">
+  <!-- "SA" monogram, One Dark. Source for every icon size: see README.md -->
   <rect width="64" height="64" rx="14" fill="#282c34"/>
-  <defs>
-    <linearGradient id="g" x1="6" y1="8" x2="58" y2="56" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#c4e2ff"/>
-      <stop offset="0.45" stop-color="#61afef"/>
-      <stop offset="1" stop-color="#3e7bc0"/>
-    </linearGradient>
-  </defs>
-  <g stroke="url(#g)" stroke-linecap="round" stroke-linejoin="round" fill="none">
-    <path stroke-width="2.5" d="M22 16 C14 14, 9 19, 9 26 C9 34, 18 36, 26 39 C34 42, 40 47, 37 54 C35 59, 24 61, 16 57"/>
-    <path stroke-width="2.6" d="M20 54 C30 40, 38 24, 44 14 C46 22, 50 40, 54 54"/>
-    <path stroke-width="1.9" d="M30 36 H48"/>
-    <path stroke-width="1.5" d="M10 58 C24 62, 42 60, 56 52 C59 50, 59 47, 55 48"/>
+  <g fill="none" stroke="#61afef" stroke-linecap="round" stroke-linejoin="round" stroke-width="5.5">
+    <path d="M27 14 C19 11, 10 15, 10 23 C10 31, 19 33, 24 35 C30 37, 33 41, 31 46 C29 52, 19 53, 11 49"/>
+    <path d="M30 52 C36 38, 42 24, 46 13 C49 24, 52 38, 56 52"/>
+    <path d="M37 39 H52" stroke-width="4.5"/>
   </g>
 </svg>

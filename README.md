@@ -37,7 +37,12 @@ js/
   terminal/
     terminal.js          input, history, Tab completion
     commands.js          the command registry
-assets/                  favicon, social card, signature
+assets/
+  favicon.svg            the icon; every other icon size is rendered from it
+  og.svg                 source of og.png, the social share card
+site.webmanifest         name, colours and icons for "Add to home screen"
+llms.txt                 plain-text summary for AI search tools
+robots.txt, sitemap.xml  crawler instructions
 ```
 
 The editor's files aren't stored anywhere as text. `workspace/files.js` writes each one from
@@ -49,12 +54,37 @@ GitHub API.
 ## Updating content
 
 1. Edit `js/content.js`.
-2. Make the same change in `index.html`: the `<main class="page">` copy and the JSON-LD in
-   `<head>`. Search engines read those, and they are the whole site with JavaScript off.
+2. Make the same change in the static copies that search engines read:
+   - `index.html`: the `<main class="page">` copy (the whole site with JavaScript off) and
+     the JSON-LD in `<head>`
+   - `llms.txt`
+   - `assets/og.svg` if a number on the share card changed (then re-render it, below)
 3. Bump `<lastmod>` in `sitemap.xml` and `dateModified` in the JSON-LD.
 
 To add a terminal command, add an entry to `COMMANDS` in `js/terminal/commands.js`. `help`
 and Tab completion pick it up automatically.
+
+## Icons and share card
+
+Every icon comes from `assets/favicon.svg`. After changing it, regenerate the rest with
+[librsvg](https://wiki.gnome.org/Projects/LibRsvg) and [ImageMagick](https://imagemagick.org):
+
+```sh
+cd assets
+sed 's/ rx="14"//' favicon.svg > /tmp/square.svg   # iOS rounds the corners itself
+sed -e 's/ rx="14"//' -e 's|<g fill="none"|<g transform="translate(6.4 6.4) scale(0.8)" fill="none"|' \
+  favicon.svg > /tmp/maskable.svg                    # Android crops to a circle; keep a safe zone
+for s in 16 32 48; do rsvg-convert -w $s -h $s favicon.svg -o /tmp/ico$s.png; done
+magick /tmp/ico16.png /tmp/ico32.png /tmp/ico48.png ../favicon.ico
+rsvg-convert -w 180 -h 180 /tmp/square.svg  -o apple-touch-icon.png
+rsvg-convert -w 192 -h 192 favicon.svg      -o icon-192.png
+rsvg-convert -w 512 -h 512 favicon.svg      -o icon-512.png
+rsvg-convert -w 512 -h 512 /tmp/maskable.svg -o icon-maskable-512.png
+```
+
+`og.png` uses web fonts, so render it in a browser instead: open `assets/og.svg` in Chrome
+with the window at 1200×630 and take a screenshot (DevTools → Run command →
+"Capture full size screenshot"), or use any headless-browser screenshot tool.
 
 ## Running locally
 

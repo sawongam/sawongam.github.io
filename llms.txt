@@ -1,0 +1,37 @@
+# Sawongam
+
+> Developer hub of Sangam Adhikari (sawongam), a Flutter Full-Stack Developer in Nepal with 3.5+ years of production apps used by 25,000+ people. Lists open-source Dart and Flutter packages, shipped apps and developer tools. The main portfolio, case studies, CV and contact details are at https://sangamadhikari.com.
+
+Currently leading mobile development of Sizzbe at Black Tech.
+
+## Packages on pub.dev
+
+- [snoop](https://pub.dev/packages/snoop): in-app debug inspector for Flutter (network, live state, logs, routes), with adapters for Dio, http, Chopper, Bloc, Riverpod, Provider, GetX, MobX and Signals
+- [droidkit](https://pub.dev/packages/droidkit): the Android toolchain for Flutter without Android Studio
+- [fts5_query](https://pub.dev/packages/fts5_query) and [drift_fts5_query](https://pub.dev/packages/drift_fts5_query): safe SQLite FTS5 search filters, with Drift integration
+- [country_phone_kit](https://pub.dev/packages/country_phone_kit): countries, flags, dial codes and phone validation
+- [tournament_bracket_kit](https://pub.dev/packages/tournament_bracket_kit): single-elimination tournament brackets
+- [multi_tap_action](https://pub.dev/packages/multi_tap_action): detect any number of taps on a widget
+- [All packages](https://pub.dev/publishers/sangamadhikari.com/packages)
+
+## Apps
+
+- [Sizzbe](https://sizzbe.com): food delivery and dining for Nepal
+- [RestroX](https://restrox.co): restaurant management, 5,000+ daily active users
+- [Chablyy](https://chablyy.com): AI social automation and voice
+- [Simple Patro](https://play.google.com/store/apps/details?id=com.simplepatro.app): offline-first Nepali calendar, 15,000+ users
+- [Khulla Digital Library](https://khulladigitallibrary.com): open-source, local-first library management
+- [Ukhan Tukka](https://ukhantukka.com): Nepali proverbs with English meanings
+
+## Developer tools
+
+- [Flutter Run for Zed](https://github.com/sawongam/zed-flutter-run): run and debug Flutter in Zed with hot reload on save
+- [Gnirehtet GUI](https://github.com/sawongam/gnirehtet-gui): share a computer's internet with an Android phone over USB
+- [Clevo Control Center for Linux](https://github.com/sawongam/clevo-control-center-linux): fan, power and keyboard control for Clevo laptops
+
+## Elsewhere
+
+- [Portfolio](https://sangamadhikari.com)
+- [Blog](https://sawongam.com)
+- [GitHub](https://github.com/sawongam)
+- [LinkedIn](https://www.linkedin.com/in/sawongam)
