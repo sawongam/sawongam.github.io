@@ -1,29 +1,40 @@
 /* Design tokens, reset and shared primitives. */
 
+/* Theme: One Dark (Atom). Every colour on the site comes from these tokens. */
 :root {
   /* Surfaces */
-  --bg: #0a1210;
-  --bg-2: #0e1a16;
-  --bg-3: #13231d;
-  --panel: #0c1713;
-  --term-bg: #070e0b;
-  --line: #1e332a;
+  --bg: #282c34;          /* editor */
+  --bg-2: #21252b;        /* title bar, tab strip */
+  --bg-3: #2c313a;        /* inputs, palette */
+  --panel: #21252b;       /* sidebar, activity rail */
+  --term-bg: #21252b;
+  --line: #181a1f;
 
   /* Text */
-  --fg: #d7e4d8;
-  --mute: #6f8576;
-  --faint: #3d5246;
+  --fg: #abb2bf;
+  --fg-strong: #d7dae0;
+  --mute: #7f848e;
+  --faint: #495162;       /* line numbers */
+  --comment: #7f848e;
 
-  /* Accents */
-  --signal: #a8ff3e;
-  --signal-dim: #6fad28;
-  --signal-wash: rgb(168 255 62 / 0.1);
-  --cyan: #5eead4;
-  --orange: #ffb45a;
-  --pink: #ff7eb6;
-  --blue: #7db7ff;
-  --red: #ff6b5a;
-  --yellow: #e8d35a;
+  /* Interaction */
+  --accent: #61afef;
+  --accent-dim: #528bff;
+  --accent-wash: rgb(97 175 239 / 0.1);
+  --hover: #2c313a;
+  --selection: #323842;
+  --find-match: rgb(229 192 123 / 0.3);
+  --status-bg: #21252b;
+  --status-fg: #9da5b4;
+
+  /* Syntax */
+  --red: #e06c75;
+  --orange: #d19a66;
+  --yellow: #e5c07b;
+  --green: #98c379;
+  --cyan: #56b6c2;
+  --blue: #61afef;
+  --purple: #c678dd;
 
   /* Type */
   --font: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
@@ -62,7 +73,7 @@ body {
 }
 
 a {
-  color: var(--signal);
+  color: var(--accent);
   text-decoration: none;
 }
 
@@ -85,7 +96,7 @@ kbd {
 }
 
 :focus-visible {
-  outline: 1px solid var(--signal);
+  outline: 1px solid var(--accent);
   outline-offset: -1px;
 }
 

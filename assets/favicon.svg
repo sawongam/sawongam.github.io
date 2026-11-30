@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="SA">
-  <rect width="64" height="64" rx="14" fill="#06110c"/>
+  <rect width="64" height="64" rx="14" fill="#282c34"/>
   <defs>
     <linearGradient id="g" x1="6" y1="8" x2="58" y2="56" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#eaffb0"/>
-      <stop offset="0.45" stop-color="#a8ff3e"/>
-      <stop offset="1" stop-color="#5f9a22"/>
+      <stop stop-color="#c4e2ff"/>
+      <stop offset="0.45" stop-color="#61afef"/>
+      <stop offset="1" stop-color="#3e7bc0"/>
     </linearGradient>
   </defs>
   <g stroke="url(#g)" stroke-linecap="round" stroke-linejoin="round" fill="none">

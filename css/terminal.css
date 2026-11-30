@@ -9,7 +9,7 @@
 }
 
 .term:focus-within {
-  box-shadow: inset 0 1px 0 rgb(168 255 62 / 0.25);
+  box-shadow: inset 0 1px 0 var(--accent);
 }
 
 .term__bar {
@@ -25,7 +25,7 @@
 }
 
 .term__cwd {
-  color: var(--signal-dim);
+  color: var(--accent-dim);
   letter-spacing: 0;
 }
 
@@ -49,7 +49,7 @@
 }
 
 .term__out .dim { color: var(--mute); }
-.term__out .ok  { color: var(--signal); }
+.term__out .ok  { color: var(--green); }
 .term__out .err { color: var(--red); }
 .term__out .cmd { color: var(--cyan); }
 
@@ -66,7 +66,7 @@
   user-select: none;
 }
 
-.term__prompt span:first-child { color: var(--signal); }
+.term__prompt span:first-child { color: var(--green); }
 .term__prompt span:last-child  { color: var(--blue); }
 
 .term__in input {
@@ -76,5 +76,5 @@
   border: 0;
   background: none;
   outline: none;
-  caret-color: var(--signal);
+  caret-color: var(--accent);
 }
