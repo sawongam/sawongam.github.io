@@ -1,0 +1,150 @@
+/* Tabs, editor buffers and syntax colours. */
+
+.workspace {
+  display: grid;
+  grid-template-rows: var(--tabs-h) minmax(0, 1fr) var(--term-h);
+  min-width: 0;
+  min-height: 0;
+}
+
+/* ---------- Tabs ---------- */
+
+.tabs {
+  display: flex;
+  overflow-x: auto;
+  border-bottom: 1px solid var(--line);
+  background: var(--bg-2);
+  scrollbar-width: thin;
+}
+
+.tab {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  border-right: 1px solid var(--line);
+  color: var(--mute);
+}
+
+.tab.is-active {
+  background: var(--bg);
+  color: var(--fg);
+  box-shadow: inset 0 -2px 0 var(--accent);
+}
+
+.tab__open {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  height: var(--tabs-h);
+  padding: 0 0.3rem 0 0.9rem;
+  border: 0;
+  background: none;
+  white-space: nowrap;
+}
+
+.tab__close {
+  width: 1.6rem;
+  height: 1.6rem;
+  margin-right: 0.3rem;
+  border: 0;
+  border-radius: 3px;
+  background: none;
+  opacity: 0.45;
+}
+
+.tab__close:hover {
+  background: var(--bg-3);
+  color: var(--red);
+  opacity: 1;
+}
+
+/* ---------- Buffers ---------- */
+
+.editor {
+  overflow: auto;
+  background:
+    var(--bg);
+}
+
+.buf {
+  --pad-top: 1.1rem;
+  position: relative;
+  display: grid;
+  grid-template-columns: 48px minmax(0, 1fr);
+  min-height: 100%;
+  font-size: var(--code-size);
+  line-height: var(--code-lh);
+}
+
+/* Highlights the line a search result jumped to. */
+.buf.has-mark::before {
+  content: "";
+  position: absolute;
+  inset-inline: 0;
+  top: calc(var(--pad-top) + var(--mark-line, 0) * var(--code-lh));
+  height: var(--code-lh);
+  background: var(--accent-wash);
+  pointer-events: none;
+}
+
+.buf__gutter {
+  display: flex;
+  flex-direction: column;
+  padding: var(--pad-top) 0.6rem 2rem 0;
+  color: var(--faint);
+  font-size: 12px;
+  text-align: right;
+  user-select: none;
+}
+
+.buf__code {
+  margin: 0;
+  padding: var(--pad-top) 1.15rem 2rem;
+  overflow-x: auto;
+  font: inherit;
+  tab-size: 2;
+}
+
+/* `<code>` would otherwise get the browser's smaller monospace size and drift from the gutter. */
+.buf__code code {
+  font: inherit;
+}
+
+.buf__code a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, currentColor 40%, transparent);
+}
+
+.buf__code a:hover {
+  text-decoration-color: currentColor;
+}
+
+/* ---------- Syntax tokens (classes come from js/lib/highlight.js) ---------- */
+
+.tok-cmt  { color: var(--comment); font-style: italic; }
+.tok-kw   { color: var(--purple); }
+.tok-type { color: var(--yellow); }
+.tok-str  { color: var(--green); }
+.tok-num  { color: var(--orange); }
+.tok-fn   { color: var(--blue); }
+.tok-key  { color: var(--red); }
+.tok-p    { color: var(--fg); }
+.tok-url  { color: var(--cyan); }
+.tok-h1   { color: var(--red); font-family: var(--display); font-weight: 800; }
+.tok-h2   { color: var(--red); font-weight: 600; }
+
+@media (max-width: 860px) {
+  .workspace {
+    grid-template-rows: var(--tabs-h) minmax(320px, 55vh) minmax(200px, 35vh);
+  }
+
+  .buf {
+    --code-size: 12px;
+    grid-template-columns: 36px minmax(0, 1fr);
+  }
+
+  .buf__code {
+    padding-left: 0.75rem;
+  }
+}
